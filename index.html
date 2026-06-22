@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Bookstore - Your Digital Library</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="stylesheet" href="booknest.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+     <header>
+          <div class="container">
+            <div class="logo">
+                <h1>BookNest</h1>
+                <p>Your Digital Library</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categoriese.html">Categories</a></li>
+                    <li><a href="featured.html">Featured</a></li>
+                    <li><a href="trending.html">Trending</a></li>
+                    <li><a href="authors.html">Authors</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+ <div class="auth-buttons">
+                <button id="login-btn" class="btn">Login</button>
+                <button id="signup-btn" class="btn btn-primary">Sign Up</button>
+            </div>
+           <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header> 
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Discover Your Next Favorite Book</h2>
+                <p>Discover the Joy of Reading.Read, Explore, Repeat, Enrich Yourself.</p>
+                 <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search for books, authors, or categories...">
+    <button id="search-btn" class="btn btn-search"><i class="fas fa-search"></i> Search</button>
+</div>
+               
+        </div>
+    </section>
+<!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <h2 class="section-title">Categories</h2>
+<class class="category-grid">
+          <div class="category-card">
+          <img src="https://th.bing.com/th/id/OIP.EZPJCwgZrsTWhGBmNkc3vQHaE8?w=270&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Investment">
+         <h3>Investment</h3>
+         <p>Learn to grow your wealth</p>
+         </div>
+         <div class="category-card">
+          <img src="https://www.adorebooks.in/wp-content/uploads/2022/04/Untitled-design-2022-04-15T050102.949-800x800.jpg" alt="History">
+          <h3>History</h3>
+          <p>Untold Stories, Unforgettable Lessons</p>
+           </div>
+           <div class="category-card">
+          <img src="https://cdn.mos.cms.futurecdn.net/sqtrZConxT6BjvbrBtyX5K-480-80.jpg" alt="Comics">
+          <h3>Comics</h3>
+          <p>Graphic novels and more</p>
+           </div>
+         <div class="category-card">
+         <img src="https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/32/d5/2a/32d52aff-9c35-c7dc-d2f0-2c64930e0edd/9780062457738.jpg/1200x630wz.png" alt="Self Improvement">
+         <h3>Self Improvement</h3>
+         <p>Become your best self</p>
+          </div>
+          <div class="category-card">
+         <img src="https://media.karousell.com/media/photos/products/2022/11/2/apj_abdul_kalam_books_collecti_1667382479_da4c04ea_progressive.jpg" alt="Biography">
+         <h3>Non-Fiction</h3>
+         <p>Inspiring life stories</p>
+          </div>
+          <div class="category-card">
+         <img src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1593375351i/54308064._SR1200,630_.jpg" alt="Kids">
+       <h3> Children’s </h3>
+       <p>Books for young readers</p>    
+        </div>
+        <div class="category-card">
+        <img src="https://th.bing.com/th/id/OIP.QtRm3KNFbQuHjMKdLGvX2wAAAA?r=0&rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3" alt="Science Fiction">
+        <h3>Fiction</h3>
+        <p>Books for Unlock Your Imagination.</p>        
+      </div> 
+      <div class="container2">
+        <a href="categoriese.html">
+        <button id="view-btn" class="btn2">view more</button>
+        </a>
+        </div>
+       </class>
+        </div>
+    </section>
+
+    <!-- Featured Books Section -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Books</h2>
+            <div class="book-grid">
+             <div class="book-card">
+             <img src="https://m.media-amazon.com/images/I/71aFt4+OTOL._AC_UF1000,1000_QL80_.jpg" alt="The Alchemist">
+             <h3>The Alchemist</h3>
+             <p>By Paulo Coelho</p>
+            </div>
+
+            <div class="book-card">
+           <img src="https://m.media-amazon.com/images/I/81BE7eeKzAL._AC_UF1000,1000_QL80_.jpg"  alt="Rich Dad Poor Dad">
+            <h3>Rich Dad Poor Dad</h3>
+            <p>By Robert Kiyosaki</p>
+            </div>
+
+         <div class="book-card">
+         <img src="https://law-all.com/image/cache/catalog/data/Book%20Images/Westland%20Books/2014/9789380658742-800x800.jpg">
+          <h3>The Immortals of Meluha</h3>
+          <p>By Amish Tripathi</p>
+           </div>
+
+        <div class="book-card">
+        <img src="https://th.bing.com/th/id/OIP.mzKHZ0FAfh3u3T8hpXdHdwHaKe?r=0&rs=1&pid=ImgDetMain" alt="Atomic Habits">
+        <h3>Atomic Habits</h3>
+        <p>By James Clear</p>
+        </div>
+
+       <div class="book-card">
+       <img src="https://th.bing.com/th/id/R.164a7d3bcf5dc3a71b7130554c84ae5c?rik=AOJaz39C3sU5vQ&riu=http%3a%2f%2fassets.teenvogue.com%2fphotos%2f588a53b9e06b68df12174324%2fmaster%2fpass%2f10.jpg&ehk=rgu96qf5SQ%2bn9Nhpon8Fylw3ZmX4DFM9kMicRLQTGtQ%3d&risl=&pid=ImgRaw&r=0" alt="the forever war">
+       <h3>The Forever War</h3>
+       <p>By Joe Haldeman</p>
+      </div>
+
+      <div class="book-card">
+     <img src="https://th.bing.com/th/id/R.3df5591212d0dddba86b45e8a257cf4d?rik=lyFjmy06Yjqj0Q&riu=http%3a%2f%2fi0.wp.com%2fhectorgarcia.org%2fwp-content%2fuploads%2f2019%2f11%2fikigai.jpg&ehk=%2bO3vXlJViDlhoSYkvfdQ8pPtarFhTzfd5ZRDMPDs6gY%3d&risl=&pid=ImgRaw&r=0" alt="Ikigai">
+      <h3>Ikigai: The Japanese Secret To A Long And Happy Life</h3>
+      <p>by Francesc García, Héctor,Miralles</p>
+      </div>
+
+       <div class="book-card">
+       <img src="https://static.openthemagazine.com/wp-content/uploads/2021/10/Savarkar8.jpg" alt="VEER SAVARKAR">
+       <h3>VEER SAVARKAR:The Man Who Could Have Prevented Partition</h3>
+       <p>By Uday Mahukar & Chirayu Pandit</p>
+      </div>
+      <div class="container2">
+        <a href="featured.html">
+        <button id="view-btn" class="btn2 btn-primary">view more</button>
+        </a>
+        </div>
+</div>
+    </section>
+    <!--Trending Books-->
+    <section id="Trending" class="Trending">
+        <div class="container">
+            <h2 class="section-title">Trending Books</h2>
+            <div class="Trending-grid">
+         <div class="Trending-card">
+         <img src="https://retrogeektoys.com/wp-content/uploads/2021/07/philip-dick_do-androids-dream-electric-sheep__blade-runner.jpg" ait="Do Androids Dream of Electric Sheep ">
+         <h3>Do Androids Dream of Electric Sheep </h3>
+         <p>by Philip K. Dick</p>
+         <div class="rating">
+         <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star-half-alt"></i>
+         </div>
+         </div>
+         <div class="Trending-card">
+         <img src="https://scholar.harvard.edu/sites/scholar.harvard.edu/files/sugatabose/files/modernsouthasia.jpg?m=1479922774" ait=" Modern South Asia">
+        <h3>Modern South Asia: History, Culture, Political Economy</h3>
+        <p>By Sugata Bose & Ayesha Jalal</p>
+        <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        </div>
+         </div>
+         <div class="Trending-card">
+         <img src="https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/F01/990/70/F019907065.jpg&v=64b9df9ak&w=1146&h=600" ait="Safe Haven">
+         <h3>Safe Haven: Investing For Financial Storms</h3>
+         <p> By Mark Spitznagel</p>
+         <div class="rating">
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star-half-alt"></i>
+         </div>
+         </div>
+         <div class="Trending-card">
+         <img src="https://brilliantbooks.lk/cdn/shop/files/MyExperimentswithTruthbyMahatmaGandhi.jpg?v=1725078761&width=1445" ait="Autobiography">
+         <h3>An Autobiography Or The Story of My Experiments With Truth</h3>
+         <p>By M K Gandhi </p>
+         <div class="rating">
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star-half-alt"></i>
+         </div>
+        </div>
+        <div class="Trending-card">
+        <img src="https://m.media-amazon.com/images/I/717XZcyYuiL._SL1200_.jpg" ait="Jataka, Panchatantra,Hitopadesha ">
+         <h3>Jataka, Panchatantra,Hitopadesha Collection: 24 Book Set </h3>
+         <p>by Anant Pai </p>
+         <div class="rating">
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star"></i>
+         <i class="fas fa-star-half-alt"></i>
+         </div>
+        </div>
+         <div class="Trending-card">
+         <img src="https://fourminutebooks.com/wp-content/uploads/2016/06/best-motivational-books-29-678x1024.jpg" ait="Zero to One">
+          <h3>Zero to One</h3>
+          <p>By Peter Thiel</p>
+          <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          </div>
+         </div>
+          
+         <div class="Trending-card">
+         <img src="https://pictures.abebooks.com/inventory/30826612716.jpg" ait="The God of Small Things">
+        <h3>The God of Small Things</h3>
+        <p>By Arundhati Roy</p>
+        <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+        </div>
+        </div>
+        <div class="container2">
+           <a href="trending.html">
+        <button id="view-btn" class="btn2">view more</button>
+        </a>
+        </div>
+
+         </div>
+         </div>
+    </section>
+    <!--Authors Section -->
+    <section id="authors" class="authors">
+        <div class="container"></div>
+            <h2 class="section-title">Authors</h2>
+            <class class="author-grid">
+         <div class="author-card">
+         <img src="https://m.media-amazon.com/images/S/amzn-author-media-prod/rtoaal9u1721n93pmiqkl7s1u1.jpg"alt="investing">
+         <h3>Morgan Housel </h3>
+        <p>investing</p>
+        </div>
+        <div class="author-card">
+        <img src="https://cypher.analyticsindiamag.com/wp-content/uploads/2022/08/Cypher-5.jpg" alt="Chetan Bhagat">
+        <h3>Chetan Bhagat</h3>
+        <p>Fiction Writer</p>
+         </div>
+      <div class="A-card">
+       <img src="https://erikhanberg.com/wp-content/uploads/2013/01/itzk450.jpeg" alt="Frank Herbert">
+        <h3>Frank Herbert</h3>
+        <p>Science Fiction</p>
+      </div>
+      <div class="author-card">
+      <img src="https://savedaughters.com/public/ckimages/ck_1653982722.webp" alt="Arundhati Roy">
+      <h3>Arundhati Roy</h3>
+      <p>Novelist, Activist</p>
+      </div>
+      <div class="author-card">
+       <img src="https://assets-global.website-files.com/63e11e2fc00acc155b8459fc/65675e3e1d5898ca545cbf83_JamesClear-Profile.webp"alt="James Clear">
+       <h3>James Clear</h3>
+       <p>Self-help Author</p>
+      </div>
+       <div class="container2">
+        <a href="authors.html">
+        <button id="view-btn" class="btn2">view more</button>
+    </a>
+        </div>
+    </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About BookNest</h2>
+            <div class="about-content">
+                <p>Booknest is a digital Library platform that provides access to thousands of books across various genres. Our mission is to make reading accessible to everyone, everywhere.</p>
+                <p>With books from renowned Indian and international authors, we cater to readers of all ages and interests. From investment guides to Biography and Autobiography, comics to self-improvement,and fiction non-fiction or Science Fiction we have something for everyone.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+        <div class="footer-content">
+        <div class="footer-section">
+         <h3>BookNest</h3>
+         <p>Your digital Library for all reading needs.</p>
+          </div>
+         <div class="footer-section">
+         <h3>Quick Links</h3>
+         <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+         <li><a href="#featured">Featured</a></li>
+        <li><a href="#authors">Authors</a></li>
+        </ul>
+        </div>
+        <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>Email: contact@booknest.com</p>
+        <p>Phone: +91 9876543210</p>
+        </div>
+        <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        </div>
+        </div>
+        <div class="copyright">
+         <p>&copy; 2025 BookNest. All rights reserved.</p>
+      </div>
+     </div>
+    </footer> 
+
+    <!-- Authentication Modals -->
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="login-form">
+            <div class="form-group">
+            <label for="login-email">Email</label>
+            <input type="email or mobile number" id="login-email or mobile number" required>
+            </div>
+            <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Login</button>
+            <p>Don't have an account? <a href="#" id="show-signup">Sign up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <div id="signup-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Create New Account</h2>
+            <form id="signup-form">
+            <div class="form-group">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" required>
+            </div>
+            <div class="form-group">
+            <label for="signup-email  or mobile number">Email or mobile Number</label>
+            <input type="email  or mobile number" id="signup-email  or mobile number" required>
+         </div>
+         <div class="form-group">
+        <label for="signup-password">Password</label>
+        <input type="password" id="signup-password" required>
+         </div>
+         <div class="form-group">
+        <label for="signup-confirm">Confirm Password</label>
+       <input type="password" id="signup-confirm" required>
+    </div>
+        <button type="submit" class="btn btn-primary">Sign Up</button>
+        <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+        </form>
+        </div>
+    </div> 
+
+    <script src="booknest.js"></script>
+</body>
+</html>
